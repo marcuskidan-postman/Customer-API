@@ -1,0 +1,46 @@
+$kind: http-example
+name: List of customers
+request:
+  url: "{{baseUrl}}:/v1/customers?country=United States"
+  method: GET
+  headers:
+    - key: X-API-key
+      value: <API Key>
+      description: "Added as a part of security scheme: apikey"
+  queryParams:
+    - key: country
+      value: United States
+      description: This is an optional parameter and it can contain a name of a
+        country. If specified, then the result will only contain customers who
+        reside in the specified countr.
+response:
+  statusCode: 200
+  statusText: OK
+  headers:
+    Content-Type: application/json
+  body:
+    type: json
+    content: |-
+      [
+        {
+          "firstName": "Peter",
+          "lastName": "Ostman",
+          "email": "peter.ostman@postman.com",
+          "mailingAddress": {
+            "city": "San Diego",
+            "state": "California",
+            "country": "United States"
+          }
+        },
+        {
+          "firstName": "Poe",
+          "lastName": "Stman",
+          "email": "poe.stman@postman.com",
+          "mailingAddress": {
+            "city": "San Diego",
+            "state": "California",
+            "country": "United States"
+          }
+        }
+      ]
+order: 3000

@@ -1,0 +1,21 @@
+$kind: http-request
+url: https://education.postmanlabs.com/v1/customers
+method: POST
+headers:
+  Content-Type: application/json
+  Accept: application/json
+body:
+  type: json
+  content: |-
+    {
+      "firstName": "Marcus",
+      "lastName": "Kidan",
+      "email": "peter.ostman@postman.com",
+      "mailingAddress": {
+        "city": "San Diego",
+        "state": "California",
+        "country": "United States"
+      }
+    }
+examples: ./.resources/Create a customer.resources/examples
+order: 2000

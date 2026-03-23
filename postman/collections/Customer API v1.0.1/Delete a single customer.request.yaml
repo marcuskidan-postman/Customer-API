@@ -1,0 +1,11 @@
+$kind: http-request
+url: https://education.postmanlabs.com:/v1/customers/:customerID
+method: DELETE
+headers:
+  Accept: application/json
+pathVariables:
+  - key: customerID
+    value: ""
+    description: (Required) UUID of the customer to delete.
+examples: ./.resources/Delete a single customer.resources/examples
+order: 5000

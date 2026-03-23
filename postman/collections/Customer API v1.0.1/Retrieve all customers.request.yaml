@@ -1,0 +1,13 @@
+$kind: http-request
+url: https://education.postmanlabs.com:/v1/customers?country=United States
+method: GET
+headers:
+  Accept: application/json
+queryParams:
+  - key: country
+    value: United States
+    description: This is an optional parameter and it can contain a name of a
+      country. If specified, then the result will only contain customers who
+      reside in the specified countr.
+examples: ./.resources/Retrieve all customers.resources/examples
+order: 1000

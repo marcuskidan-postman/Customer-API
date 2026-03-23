@@ -1,0 +1,28 @@
+$kind: http-example
+name: Internal error
+request:
+  url: "{{baseUrl}}:/v1/customers?country=Hungary"
+  method: GET
+  headers:
+    - key: X-API-key
+      value: <API Key>
+      description: "Added as a part of security scheme: apikey"
+  queryParams:
+    - key: country
+      value: Hungary
+      description: This is an optional parameter and it can contain a name of a
+        country. If specified, then the result will only contain customers who
+        reside in the specified countr.
+response:
+  statusCode: 500
+  statusText: Internal Server Error
+  headers:
+    Content-Type: application/json
+  body:
+    type: json
+    content: |-
+      {
+        "status": "500",
+        "error": "Internal server error."
+      }
+order: 6000

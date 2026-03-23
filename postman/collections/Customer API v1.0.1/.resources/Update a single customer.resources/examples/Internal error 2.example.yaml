@@ -1,0 +1,32 @@
+$kind: http-example
+name: Internal error
+request:
+  url: "{{baseUrl}}:/v1/customers/:customerID"
+  method: PUT
+  headers:
+    - key: Content-Type
+      value: application/json
+    - key: X-API-key
+      value: <API Key>
+      description: "Added as a part of security scheme: apikey"
+  pathVariables:
+    customerID: 11111111-ef9f-4ffa-8f71-a6eedf1f95b7
+  body:
+    type: json
+    content: |-
+      {
+
+      }
+response:
+  statusCode: 500
+  statusText: Internal Server Error
+  headers:
+    Content-Type: application/json
+  body:
+    type: json
+    content: |-
+      {
+        "status": "500",
+        "error": "Internal server error."
+      }
+order: 6000

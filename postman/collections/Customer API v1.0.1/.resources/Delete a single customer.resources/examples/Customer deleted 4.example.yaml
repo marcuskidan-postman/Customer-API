@@ -1,0 +1,24 @@
+$kind: http-example
+name: Customer deleted
+request:
+  url: "{{baseUrl}}:/v1/customers/:customerID"
+  method: DELETE
+  headers:
+    - key: X-API-key
+      value: <API Key>
+      description: "Added as a part of security scheme: apikey"
+  pathVariables:
+    customerID: 0729d37c-ef9f-4ffa-8f71-a6eedf1f95b7
+response:
+  statusCode: 200
+  statusText: OK
+  headers:
+    Content-Type: application/json
+  body:
+    type: json
+    content: |-
+      {
+        "customerID": "0729d37c-ef9f-4ffa-8f71-a6eedf1f95b7",
+        "operation": "deleted"
+      }
+order: 7000

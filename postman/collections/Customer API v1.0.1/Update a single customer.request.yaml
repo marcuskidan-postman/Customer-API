@@ -1,0 +1,25 @@
+$kind: http-request
+url: https://education.postmanlabs.com:/v1/customers/:customerID
+method: PUT
+headers:
+  Content-Type: application/json
+  Accept: application/json
+pathVariables:
+  - key: customerID
+    value: 0729d37c-ef9f-4ffa-8f71-a6eedf1f95b7
+    description: (Required)  UUID of the customer to update.
+body:
+  type: json
+  content: |-
+    {
+      "firstName": "Peter",
+      "lastName": "Ostman",
+      "email": "peter.ostman@postman.com",
+      "mailingAddress": {
+        "city": "San Diego",
+        "state": "California",
+        "country": "United States"
+      }
+    }
+examples: ./.resources/Update a single customer.resources/examples
+order: 4000
